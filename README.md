@@ -1,2 +1,0 @@
-# ImageProcessing
-Xử Lý Ảnh 
